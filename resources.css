@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@font-face {
+    font-family:Cormorant ;
+    src: url(https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700);
+    font-style:normal;
+}
+*{
+    font-family:"Cormorant Garamond", serif;
+    background-color: #f5f2eb;
+    padding:2px;
+}
+.source-item {
+    display: flex;
+    align-items: center;
+    gap:8px;
+    padding: 20px 0;
+    border-bottom: 1px solid #d5d3ce;
+}
+
+.source-item img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.source-info {
+    display: flex;
+    flex-direction: column;
+    gap:4px;
+}
+
+.source-info p {
+    font-size: 17px;
+    color: #4a5d4e;
+}
+
+.source-info a {
+    color: #1f2124;
+    text-decoration: none;
+    width: fit-content;
+    padding-bottom: 4px;
+}
+/* Header */
+.header {
+    display: flex;
+    justify-content:left;
+    align-items: center;
+    background-color: #f5f3ef;
+
+}
+
+.logo {
+    color: #242424;
+    text-decoration: none;
+        padding:20px
+}
+
+.header nav {
+    display: flex;
+    gap: 20px;
+}
+
+.header nav a {
+    color: #242424;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.header nav a:hover {
+    opacity: 0.6;
+}
+
+
+
+
+
+
+/* Resources page */
+
+/*  page background */
+html,
+body {
+    background-color: #e8e3d8;
+    margin: 0;
+    min-height: 100%;
+}
+
+
+/* Centre page */
+.resources-container {
+    width: 85%;
+    max-width: 1100px;
+    min-height: 80vh;
+
+    margin: 40px auto;
+    padding: 25px 35px;
+
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 3px;
+}
+
+/* Navigation */
+.links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding-bottom: 0px;
+    border-bottom: 2px solid #e8e3d8;
+}
+
+.links a {
+    color: black;
+    text-decoration: none;
+
+    font-size: 18px;
+    padding: 10px;
+
+}
+
+.links a:hover {
+    color:#4a5d4e
+}
+
+/* Main content */
+
+.resources-content h1 {
+    font-size: 36px;
+}
+
+.resources-content h2 {
+    font-size: 24px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+/* References  */
+.reference-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.reference-list li {
+    color: black;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 1px;
+}
+
+.reference-list a {
+    color: black;
+    text-decoration: underline;
+}
+
+.reference-list a:hover {
+    color:#4a5d4e
+}
+
+/* Responsive sizing */
+@media (max-width: 700px) {
+    .resources-container {
+        width: 95%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .resources-content h1 {
+        font-size: 29px;
+    }
+
+    .resources-content h2 {
+        font-size: 21px;
+    }
+}

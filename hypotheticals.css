@@ -1,0 +1,221 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@font-face {
+    font-family:Cormorant ;
+    src: url(https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700);
+    font-style:normal;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #1e1f21;
+    font-family: Cormorant, "Times New Roman", serif;
+}
+
+/* Header */
+
+.game-header {
+    text-align: center;
+    padding: 35px 20px 25px;
+    position: relative;
+}
+
+.back-link {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+    color: #1e1f21;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: white;
+}
+
+.game-header > p:first-of-type {
+    color: #1e1f21;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.game-header h1 {
+    font-size: clamp(32px, 6vw, 54px);
+    color: #1e1f21;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #1e1f21;
+    font-style: italic;
+}
+
+/* Main game panel */
+
+.game-container {
+    width: min(750px, 90%);
+    margin: 3px auto;
+}
+
+
+.hidden {
+    display: none;
+}
+
+.eyebrow {
+    color: #1e1f21;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.game-screen h2 {
+    color: #1e1f21;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.game-screen p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.game-screen h3 {
+    margin: 28px 0 15px;
+    color: #493a27;
+    font-size: 19px;
+}
+
+/* Scenario information */
+
+.scenario-top {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #c9b995;
+    padding-bottom: 13px;
+    margin-bottom: 25px;
+    color: #1e1f21;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Choice buttons */
+
+.choices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.choice-button {
+    width: 100%;
+    padding: 16px 18px;
+    text-align: left;
+    background: #e2d7bf;
+    border: 1px solid #b9a77f;
+    color: #30291f;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.choice-button:hover:not(:disabled) {
+    background: #d2c19e;
+    transform: translateX(4px);
+}
+
+.choice-button:disabled {
+    cursor: default;
+    opacity: 0.7;
+}
+
+.choice-button.selected {
+    background: #c8b17e;
+    border-color: #806638;
+    opacity: 1;
+}
+
+/* Feedback */
+
+.feedback {
+    margin-top: 22px;
+    padding: 17px;
+    background: #e3dccb;
+    border-left: 3px solid #92743c;
+    color: #393125;
+}
+
+.feedback.hidden {
+    display: none;
+}
+
+/* Main buttons */
+
+.game-button {
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #493a27;
+    border: 1px solid #b99b5b;
+    color: #f5ead0;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.game-button:hover {
+    background: #725a35;
+}
+
+.score-display {
+    margin-top: 25px;
+    padding: 20px;
+    background: #e2d7bf;
+    border: 1px solid #c9b995;
+}
+
+.score-display p {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: #bdb5a5;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .game-header {
+        padding-top: 75px;
+    }
+
+    .back-link {
+        top: 20px;
+        left: 20px;
+    }
+
+    .game-screen {
+        padding: 25px;
+    }
+
+    .game-screen h2 {
+        font-size: 25px;
+    }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search Results | ComethYe</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/search.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="banner"></div>
+    </header>
+
+    <main class="search-results-page">
+
+
+
+
+        <h1>Search Results</h1>
+
+
+        <form class="search-form" action="search.html" method="GET">
+            <input type="search" name="q" id="searchInput" placeholder="mythology" required>
+
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="result-count"></p>
+
+        <div id="results-container">
+            <p>Searching...</p>
+        </div>
+        <div class="search-navigation">
+
+            <button type="button" onclick="goBack()">
+                ← Back
+            </button>
+
+            <button type="button" onclick="goHome()">
+                Home
+            </button>
+
+        </div>
+    </main>
+
+    <script src="js/search.js"></script>
+
+</body>
+
+</html>
